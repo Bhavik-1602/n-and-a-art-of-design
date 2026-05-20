@@ -1,0 +1,8 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+/* Default font family */
+body {
+  font-family: 'Poppins', sans-serif;
+}
