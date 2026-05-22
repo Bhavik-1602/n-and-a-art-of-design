@@ -28,7 +28,7 @@ export function Collection() {
       color: "Blush Pink",
       fabric: "Georgette with Net Dupatta",
       image: "../../../public/778A4943.JPG",
-      price: "₹1999"
+      price: "₹2,999"
     },
     {
       id: 2,
@@ -37,7 +37,7 @@ export function Collection() {
       color: "Lavender",
       fabric: "Premium Chiffon",
       image: "../../../public/778A4953.JPG",
-      price: "₹1999"
+      price: "₹2,999"
     },
     {
       id: 3,
@@ -46,7 +46,7 @@ export function Collection() {
       color: "Multi-color Ombre",
       fabric: "Cotton with Mirror Work",
       image: "../../../public/778A5522.JPG",
-      price: "₹7,999"
+      price: "₹2,999"
     },
     {
       id: 4,
@@ -55,7 +55,7 @@ export function Collection() {
       color: "Mint Green",
       fabric: "Rayon with Embroidery",
       image: "../../../public/778A4951.JPG",
-      price: "₹5,999"
+      price: "₹2,999"
     },
     {
       id: 5,
@@ -64,7 +64,7 @@ export function Collection() {
       color: "Peach Orange",
       fabric: "Silk with Gold Detailing",
       image: "../../../public/778A4957.JPG",
-      price: "₹12,999"
+      price: "₹2,999"
     },
     {
       id: 6,
@@ -73,7 +73,7 @@ export function Collection() {
       color: "Baby Blue",
       fabric: "Cotton Blend",
       image: "../../../public/778A4947.JPG",
-      price: "₹4,999"
+      price: "₹2,999"
     },
     {
       id: 7,
@@ -82,7 +82,7 @@ export function Collection() {
       color: "Aqua Blue",
       fabric: "Georgette with Sequins",
       image: "../../../public/778A5550.JPG",
-      price: "₹9,999"
+      price: "₹2,999"
     },
     // {
     //   id: 8,

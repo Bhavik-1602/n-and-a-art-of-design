@@ -41,15 +41,15 @@ export function Footer() {
             <ul className="space-y-3" style={{ fontFamily: 'Poppins, sans-serif' }}>
               <li className="flex items-center text-gray-700">
                 <Phone size={16} className="mr-2" />
-                <span>+91 XXXXX XXXXX</span>
+                <span>+91 81414 77327 </span>
               </li>
               <li className="flex items-center text-gray-700">
                 <Mail size={16} className="mr-2" />
-                <span>info@naartofdesign.com</span>
+                <span>valanisha886@gmail.com</span>
               </li>
               <li className="flex items-start text-gray-700">
                 <MapPin size={16} className="mr-2 mt-1" />
-                <span>Your Location, City, India</span>
+                <span>Rajkot, India</span>
               </li>
             </ul>
           </div>
